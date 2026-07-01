@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6o0148/a/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 因明論理門十四過類疏
+  edition:
+    short: a
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/A/A119/A119n1548.xml
+    old_id: A119n1548
+hash: sha256:85c66cb4337e17308adb00858c47d7dc37ca16275e5da98cb0914bba22c78832

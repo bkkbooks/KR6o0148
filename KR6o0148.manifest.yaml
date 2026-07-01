@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR6o0148/v1
+canonical_location: https://kanripo.org/bkk/KR6o0148/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 因明論理門十四過類疏
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/A/A119/A119n1548.xml
+    old_id: A119n1548
+  edition:
+    short: bkk
+editions:
+- short: 金藏
+  label: 金藏
+  source_xml_id: wit.orig
+- short: A
+assets:
+  parts:
+  - {seq: 0, filename: KR6o0148_000.yaml, hash: 'sha256:85c66cb4337e17308adb00858c47d7dc37ca16275e5da98cb0914bba22c78832'}
+  - {seq: 1, filename: KR6o0148_001.yaml, hash: 'sha256:1c6fad5607106654211a49c83bdd9d11fccee90e8e381c42659f4bffcc854ca0'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6o0148_001.markers.yaml, hash: 'sha256:8128ecf137ad3a9ed031d131795afd909c19db710fdea1cbf750c9ab67cd8457'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6o0148_A_001-juan-start
+    span:
+    - body
+    - 0
+    - 9343
+  label: 因明論理門十四過類䟽　　　　　　　黍
+  type: juan
+  level: 1
+hash: sha256:b879edcc8c74a2487362fa52919eddade5ba56eb10e8b51ec7e34eac8341d5b1
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
