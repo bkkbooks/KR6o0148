@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6o0148/v1
 canonical_location: https://kanripo.org/bkk/KR6o0148/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 因明論理門十四過類疏
   source:
@@ -19,10 +19,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6o0148_000.yaml, hash: 'sha256:85c66cb4337e17308adb00858c47d7dc37ca16275e5da98cb0914bba22c78832'}
-  - {seq: 1, filename: KR6o0148_001.yaml, hash: 'sha256:4dd55a8f98f5bb20e4278a780590f768b0a67017ad047efcfbe2cea53439a06c'}
+  - {seq: 1, filename: KR6o0148_001.yaml, hash: 'sha256:6d09eef9de83d8bea955cc6458836cc388426bb23feae30421b181fd3ed567e5'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6o0148_000.markers.yaml, hash: 'sha256:1c01ce120bbfdb3d670ebeae848dd032144f03ce344c145894e8b27de0b71fc0'}
-  - {seq: 1, role: markers, filename: assets/KR6o0148_001.markers.yaml, hash: 'sha256:ef934752e5b301b6d35b7289f9ed3782f85491692a084562413fbaf258ef19fd'}
+  - {seq: 1, role: markers, filename: assets/KR6o0148_001.markers.yaml, hash: 'sha256:f92daf415d67f6878af6677a41bcd13cf37d713e0f02ec96568adf63cadc2639'}
 table_of_contents:
 - ref:
     seq: 1
@@ -34,4 +34,7 @@ table_of_contents:
   label: 因明論理門十四過類䟽　　　　　　　黍
   type: juan
   level: 1
-hash: sha256:95b2084407a63e83c96487a5e550fa0f87b0f72274461472688e0068c98a07f2
+hash: sha256:19d19af46213454b0e60995f2fe7bf46315f5a3c6af0467a9f6a80f5ed246fbe
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
